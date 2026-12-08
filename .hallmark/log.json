@@ -1,0 +1,32 @@
+[
+ {
+  "shape": "Conversational FAQ",
+  "theme": "furrow",
+  "axes": "light/grotesk-sans/cool",
+  "hero": "Stage",
+  "nav": "masthead",
+  "footer": "mast",
+  "imagery": "product sample in hero and software, library 1, natural",
+  "photos": [
+   "Network_switches.jpg"
+  ],
+  "entry": "index.html",
+  "fingerprint": "faq/stage/masthead/mast/rows-switcher-band-table-statement-form/sample-record",
+  "sections": [
+   "Hero",
+   "Rows",
+   "Switcher",
+   "Band",
+   "Table",
+   "Statement",
+   "Rows (FAQ)",
+   "Form",
+   "Footer"
+  ],
+  "signature": "the weekly support block as a notebook record",
+  "waived": [],
+  "prompt": "Island Works marketing site, IT and software for NDIS providers",
+  "date": "2026-12-08",
+  "mode": "build"
+ }
+]
